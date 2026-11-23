@@ -21,9 +21,10 @@
 		<Compile Include="..\ImplicitUsings.Primitives.cs">
 			<LinkBase>Properties</LinkBase>
 		</Compile>
-		<Compile Include="..\ImplicitUsings.Models.cs">
-			<LinkBase>Properties</LinkBase>
-		</Compile>
+		<Using Include="BD.WTTS.Models" />
+		<Using Include="BD.WTTS.Models.Abstractions" />
+		<Using Include="ReactiveUI.Reactive" />
+		<Using Include="ReactiveUI.SourceGenerators" />
 		<Compile Include="..\BD.WTTS.Primitives.Models\Models\**\*.cs"
 				 Exclude="..\BD.WTTS.Primitives.Models\Models\Authenticator\AuthenticatorExportDTO.cs">
 			<LinkBase>Models</LinkBase>
@@ -42,10 +43,9 @@
 		<PackageReference Include="BD.Common.Primitives" />
 		<PackageReference Include="BD.Common.BirthDate" />
 		<PackageReference Include="BD.Common.PhoneNumber" />
-		<PackageReference Include="BD.Common.Mvvm" />
 		<PackageReference Include="DynamicData" />
-		<PackageReference Include="ReactiveUI" />
-		<PackageReference Include="ReactiveUI.Fody" />
+		<PackageReference Include="ReactiveUI.Reactive" />
+		<PackageReference Include="ReactiveUI.SourceGenerators" PrivateAssets="all" />
 		<PackageReference Include="BD.Common.Essentials.Utils" />
 	</ItemGroup>
 

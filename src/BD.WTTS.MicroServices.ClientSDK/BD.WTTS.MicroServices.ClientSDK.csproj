@@ -40,7 +40,6 @@
 		<PackageReference Include="Polly" />
 		<PackageReference Include="System.Private.Uri" />
 		<PackageReference Include="System.Text.RegularExpressions" />
-		<PackageReference Include="fusillade" />
 	</ItemGroup>
 
 	<ItemGroup>

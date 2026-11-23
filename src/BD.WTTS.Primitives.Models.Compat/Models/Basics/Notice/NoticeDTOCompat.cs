@@ -74,7 +74,6 @@ public sealed partial class NoticeDTOCompat : IKeyModel<Guid>
 #if !__NOT_HAVE_S_JSON__
     [S_JsonIgnore]
 #endif
-    [Reactive]
     public bool HasRead { get; set; }
 #endif
 }

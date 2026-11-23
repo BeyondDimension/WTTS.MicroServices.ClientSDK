@@ -9,6 +9,8 @@
 		<Compile Include="..\ImplicitUsings.ReactiveUI.cs">
 			<LinkBase>Properties</LinkBase>
 		</Compile>
+		<Using Include="ReactiveUI.Reactive" />
+		<Using Include="ReactiveUI.SourceGenerators" />
 		<Compile Include="..\ImplicitUsings.JsonProperty.cs">
 			<LinkBase>Properties</LinkBase>
 		</Compile>
@@ -41,8 +43,8 @@
 		<PackageReference Include="BD.Common.PhoneNumber" />
 		<PackageReference Include="BD.Common.Mvvm" />
 		<PackageReference Include="DynamicData" />
-		<PackageReference Include="ReactiveUI" />
-		<PackageReference Include="ReactiveUI.Fody" />
+		<PackageReference Include="ReactiveUI.Reactive" />
+		<PackageReference Include="ReactiveUI.SourceGenerators" PrivateAssets="all" />
 		<PackageReference Include="BD.Common.Essentials.Utils" />
 	</ItemGroup>
 

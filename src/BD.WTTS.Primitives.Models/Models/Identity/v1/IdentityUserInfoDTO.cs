@@ -1,4 +1,4 @@
-// ReSharper disable once CheckNamespace
+﻿// ReSharper disable once CheckNamespace
 namespace BD.WTTS.Models;
 
 /// <summary>
@@ -18,8 +18,10 @@ public sealed partial class IdentityUserInfoDTO_v1 :
     [MPKey(1), MP2Key(1)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial string NickName { get; set; } = string.Empty;
+#else
     public string NickName { get; set; } = string.Empty;
+#endif
 
     [MPKey(2), MP2Key(2)]
     public Guid Avatar { get; set; }
@@ -30,8 +32,10 @@ public sealed partial class IdentityUserInfoDTO_v1 :
     [MPKey(3), MP2Key(3)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial uint Experience { get; set; }
+#else
     public uint Experience { get; set; }
+#endif
 
     /// <summary>
     /// 余额
@@ -45,14 +49,18 @@ public sealed partial class IdentityUserInfoDTO_v1 :
     [MPKey(5), MP2Key(5)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial byte Level { get; set; }
+#else
     public byte Level { get; set; }
+#endif
 
     [MPKey(6), MP2Key(6)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial long? SteamAccountId { get; set; }
+#else
     public long? SteamAccountId { get; set; }
+#endif
 
     [MPKey(7), MP2Key(7)]
     public Gender Gender { get; set; }
@@ -100,20 +108,26 @@ public sealed partial class IdentityUserInfoDTO_v1 :
     [MPKey(12), MP2Key(12)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial string? MicrosoftAccountEmail { get; set; }
+#else
     public string? MicrosoftAccountEmail { get; set; }
+#endif
 
     [MPKey(13), MP2Key(13)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial string? AppleAccountEmail { get; set; }
+#else
     public string? AppleAccountEmail { get; set; }
+#endif
 
     [MPKey(14), MP2Key(14)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial string? QQNickName { get; set; }
+#else
     public string? QQNickName { get; set; }
+#endif
 
     /// <summary>
     /// 通过快速登录获取的头像 Url
@@ -121,8 +135,10 @@ public sealed partial class IdentityUserInfoDTO_v1 :
     [MPKey(15), MP2Key(15)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial Dictionary<ExternalLoginChannel, string>? AvatarUrl { get; set; }
+#else
     public Dictionary<ExternalLoginChannel, string>? AvatarUrl { get; set; }
+#endif
 
     /// <summary>
     /// 用户类型
@@ -130,8 +146,10 @@ public sealed partial class IdentityUserInfoDTO_v1 :
     [MPKey(16), MP2Key(16)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial UserType UserType { get; set; }
+#else
     public UserType UserType { get; set; }
+#endif
 
     /// <summary>
     /// 下级所需经验
@@ -139,8 +157,10 @@ public sealed partial class IdentityUserInfoDTO_v1 :
     [MPKey(17), MP2Key(17)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial uint NextExperience { get; set; }
+#else
     public uint NextExperience { get; set; }
+#endif
 
     /// <summary>
     /// 是否签到
@@ -148,8 +168,10 @@ public sealed partial class IdentityUserInfoDTO_v1 :
     [MPKey(18), MP2Key(18)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial bool IsSignIn { get; set; }
+#else
     public bool IsSignIn { get; set; }
+#endif
 
     /// <summary>
     /// 手机号
@@ -157,8 +179,10 @@ public sealed partial class IdentityUserInfoDTO_v1 :
     [MPKey(19), MP2Key(19)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial string? PhoneNumber { get; set; }
+#else
     public string? PhoneNumber { get; set; }
+#endif
 
     /// <summary>
     /// 个性签名
@@ -166,8 +190,10 @@ public sealed partial class IdentityUserInfoDTO_v1 :
     [MPKey(20), MP2Key(20)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial string? PersonalizedSignature { get; set; }
+#else
     public string? PersonalizedSignature { get; set; }
+#endif
 
     /// <summary>
     /// 加速器 OpenId
@@ -175,8 +201,10 @@ public sealed partial class IdentityUserInfoDTO_v1 :
     [MPKey(21), MP2Key(21)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial string? WattOpenId { get; set; }
+#else
     public string? WattOpenId { get; set; }
+#endif
 
     /// <summary>
     /// 邮箱地址
@@ -184,8 +212,10 @@ public sealed partial class IdentityUserInfoDTO_v1 :
     [MPKey(22), MP2Key(22)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial string? Email { get; set; }
+#else
     public string? Email { get; set; }
+#endif
 
     /// <summary>
     /// 邮箱地址已确认
@@ -193,8 +223,10 @@ public sealed partial class IdentityUserInfoDTO_v1 :
     [MPKey(23), MP2Key(23)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial bool EmailConfirmed { get; set; }
+#else
     public bool EmailConfirmed { get; set; }
+#endif
 
     /// <summary>
     /// 已设置密码
@@ -202,18 +234,24 @@ public sealed partial class IdentityUserInfoDTO_v1 :
     [MPKey(24), MP2Key(24)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial bool HasPassword { get; set; }
+#else
     public bool HasPassword { get; set; }
+#endif
 
     [MPKey(25), MP2Key(25)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial string? AlipayNickName { get; set; }
+#else
     public string? AlipayNickName { get; set; }
+#endif
 
     [MPKey(26), MP2Key(26)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial string? WeixinNickName { get; set; }
+#else
     public string? WeixinNickName { get; set; }
+#endif
 }

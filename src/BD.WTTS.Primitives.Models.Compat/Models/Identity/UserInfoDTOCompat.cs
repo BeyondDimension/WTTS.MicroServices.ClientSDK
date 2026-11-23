@@ -1,4 +1,4 @@
-// ReSharper disable once CheckNamespace
+﻿// ReSharper disable once CheckNamespace
 namespace BD.WTTS.Models;
 
 /// <summary>
@@ -19,8 +19,10 @@ public sealed partial class UserInfoDTOCompat :
     [MPKey(1), MP2Key(1)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial string NickName { get; set; } = string.Empty;
+#else
     public string NickName { get; set; } = string.Empty;
+#endif
 
     [MPKey(2), MP2Key(2)]
     public Guid Avatar { get; set; }
@@ -31,8 +33,10 @@ public sealed partial class UserInfoDTOCompat :
     [MPKey(3), MP2Key(3)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial uint Experience { get; set; }
+#else
     public uint Experience { get; set; }
+#endif
 
     /// <summary>
     /// 机油、体力、疲劳值、积分1
@@ -40,8 +44,10 @@ public sealed partial class UserInfoDTOCompat :
     [MPKey(4), MP2Key(4)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial int EngineOil { get; set; }
+#else
     public int EngineOil { get; set; }
+#endif
 
     /// <summary>
     /// 代币、硬币、积分2
@@ -61,14 +67,18 @@ public sealed partial class UserInfoDTOCompat :
     [MPKey(7), MP2Key(7)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial byte Level { get; set; }
+#else
     public byte Level { get; set; }
+#endif
 
     [MPKey(8), MP2Key(8)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial long? SteamAccountId { get; set; }
+#else
     public long? SteamAccountId { get; set; }
+#endif
 
     [MPKey(9), MP2Key(9)]
     public Gender Gender { get; set; }
@@ -116,27 +126,35 @@ public sealed partial class UserInfoDTOCompat :
     [MPKey(14), MP2Key(14)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial string? MicrosoftAccountEmail { get; set; }
+#else
     public string? MicrosoftAccountEmail { get; set; }
+#endif
 
     [Obsolete("Unable to get the true value, use QQNickName instead.")]
     [MPKey(15), MP2Key(15)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial long? QQAccountNumber { get; set; }
+#else
     public long? QQAccountNumber { get; set; }
+#endif
 
     [MPKey(16), MP2Key(16)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial string? AppleAccountEmail { get; set; }
+#else
     public string? AppleAccountEmail { get; set; }
+#endif
 
     [MPKey(17), MP2Key(17)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial string? QQNickName { get; set; }
+#else
     public string? QQNickName { get; set; }
+#endif
 
     /// <summary>
     /// 通过快速登录获取的头像 Url
@@ -144,8 +162,10 @@ public sealed partial class UserInfoDTOCompat :
     [MPKey(18), MP2Key(18)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial Dictionary<ExternalLoginChannel, string>? AvatarUrl { get; set; }
+#else
     public Dictionary<ExternalLoginChannel, string>? AvatarUrl { get; set; }
+#endif
 
     /// <summary>
     /// 用户类型
@@ -153,8 +173,10 @@ public sealed partial class UserInfoDTOCompat :
     [MPKey(19), MP2Key(19)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial UserType UserType { get; set; }
+#else
     public UserType UserType { get; set; }
+#endif
 
     /// <summary>
     /// 下级所需经验
@@ -162,8 +184,10 @@ public sealed partial class UserInfoDTOCompat :
     [MPKey(20), MP2Key(20)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial uint NextExperience { get; set; }
+#else
     public uint NextExperience { get; set; }
+#endif
 
     /// <summary>
     /// 是否签到
@@ -171,8 +195,10 @@ public sealed partial class UserInfoDTOCompat :
     [MPKey(21), MP2Key(21)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial bool IsSignIn { get; set; }
+#else
     public bool IsSignIn { get; set; }
+#endif
 
     /// <summary>
     /// 手机号
@@ -180,6 +206,8 @@ public sealed partial class UserInfoDTOCompat :
     [MPKey(22), MP2Key(22)]
 #if MVVM_VM
     [Reactive]
-#endif
+    public partial string? PhoneNumber { get; set; }
+#else
     public string? PhoneNumber { get; set; }
+#endif
 }

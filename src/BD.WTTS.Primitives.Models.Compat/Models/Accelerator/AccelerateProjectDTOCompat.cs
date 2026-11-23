@@ -15,23 +15,6 @@ public sealed partial class AccelerateProjectDTOCompat
 {
     string DebuggerDisplay => $"{Name}, {DomainNames}";
 
-#if MVVM_VM
-    public AccelerateProjectDTOCompat()
-    {
-        this.WhenAnyValue(v => v)
-              .Subscribe(x =>
-              {
-                  if (Items.Any_Nullable())
-                  {
-                      foreach (var item in Items)
-                      {
-                          item.Enable = x.Enable;
-                      }
-                  }
-              });
-    }
-#endif
-
     /// <summary>
     /// 显示名称
     /// </summary>
