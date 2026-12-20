@@ -5,7 +5,7 @@ namespace BD.WTTS;
 /// <summary>MessagePack options for the SDK's indexed API contracts and LZ4 block-array envelope.</summary>
 public static class ApiMessagePack
 {
-    public static MessagePackSerializerOptions Options { get; } = Serializable.lz4Options.WithResolver(
+    public static MessagePackSerializerOptions Options { get; } = new MessagePackSerializerOptions(
         CompositeResolver.Create(
             BuiltinResolver.Instance,
             ApiMessagePackResolver.Instance,
@@ -16,7 +16,7 @@ public static class ApiMessagePack
             // Standalone/JIT SDK users can supply additional contracts and use older BD.Common packages.
             StandardResolver.Instance
 #endif
-        ));
+        )).WithCompression(MessagePackCompression.Lz4BlockArray);
 }
 
 [GeneratedMessagePackResolver]
