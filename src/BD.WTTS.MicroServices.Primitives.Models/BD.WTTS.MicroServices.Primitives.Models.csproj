@@ -19,10 +19,6 @@
 		</Compile>
 	</ItemGroup>
 
-	<ItemGroup>
-		<PackageReference Include="BD.Common" />
-		<PackageReference Include="BD.Common.Primitives" />
-	</ItemGroup>
 
 	<ItemGroup>
 		<ProjectReference Include="..\..\ref\WTTS.Public\src\BD.WTTS.MicroServices.Primitives.Resources\BD.WTTS.MicroServices.Primitives.Resources.csproj" />
@@ -30,6 +26,12 @@
 		<ProjectReference Include="..\BD.WTTS.Primitives.Models\BD.WTTS.Primitives.Models.csproj" />
 		<ProjectReference Include="..\..\ref\WTTS.Public\src\BD.WTTS.Primitives.Resources\BD.WTTS.Primitives.Resources.csproj" />
 		<ProjectReference Include="..\BD.WTTS.Primitives\BD.WTTS.Primitives.csproj" />
+	</ItemGroup>
+
+
+	<ItemGroup>
+		<ProjectReference Include="..\..\..\Common\src\BD.Common\BD.Common.csproj" />
+		<ProjectReference Include="..\..\..\Common\src\BD.Common.Primitives\BD.Common.Primitives.csproj" />
 	</ItemGroup>
 
 	<Import Project="..\TFM_NETX.props" />

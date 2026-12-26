@@ -1,7 +1,6 @@
 namespace BD.WTTS.Models;
 
 [MemoryPackUnion(0, typeof(XunYouVipEndTimeResponse))]
-[MPObj]
 public abstract partial record class XunYouBaseResponse<TData> where TData : notnull
 {
     [JsonPropertyName("code")]

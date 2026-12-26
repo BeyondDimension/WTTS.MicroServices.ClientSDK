@@ -51,6 +51,7 @@ public sealed partial class DomainConfig : IDomainConfig
 /// <summary>
 /// 域名配置
 /// </summary>
+[MessagePack.Union(0, typeof(DomainConfig))]
 public interface IDomainConfig
 {
     /// <summary>
